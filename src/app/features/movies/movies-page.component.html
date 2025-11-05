@@ -1,0 +1,33 @@
+<section class="page">
+  <mat-toolbar color="primary" class="page__toolbar">
+    <span>Movies</span>
+    <span class="spacer"></span>
+    <app-search-bar (search)="onSearch($event)"></app-search-bar>
+  </mat-toolbar>
+
+  <div class="page__content">
+    @if (isLoading()) {
+      <div class="state" aria-live="polite">
+        <mat-spinner diameter="40"></mat-spinner>
+      </div>
+    }
+
+    @if (!isLoading() && error()) {
+      <div class="state state--error">{{ error() }}</div>
+    }
+
+    @if (!isLoading() && !error() && filtered().length === 0) {
+      <div class="state state--empty">No movies found</div>
+    }
+
+    @if (!isLoading() && !error() && filtered().length > 0) {
+      <div class="grid">
+        @for (movie of filtered(); track movie.id) {
+          <app-movie-card [movie]="movie" (open)="openDetails(movie)"></app-movie-card>
+        }
+      </div>
+    }
+  </div>
+</section>
+
+

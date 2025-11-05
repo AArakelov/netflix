@@ -1,0 +1,18 @@
+<mat-card class="card" role="button" tabindex="0" (click)="open.emit(movie())" (keydown.enter)="open.emit(movie())" (keydown.space)="$event.preventDefault(); open.emit(movie())" [attr.aria-label]="'Open details for ' + movie().title">
+  <div class="card__poster-wrap">
+    <img
+      [ngSrc]="movie().posterUrl"
+      width="300"
+      height="450"
+      class="card__poster"
+      [alt]="movie().title + ' poster'"
+      priority
+    />
+  </div>
+  <mat-card-content class="card__meta">
+    <h3 class="card__title">{{ movie().title }}</h3>
+    <p class="card__year">{{ movie().year }}</p>
+  </mat-card-content>
+</mat-card>
+
+

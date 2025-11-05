@@ -1,0 +1,51 @@
+.page {
+  display: flex;
+  flex-direction: column;
+}
+
+.page__toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.spacer { flex: 1; }
+
+.page__content {
+  padding: 1rem;
+}
+
+.state {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+}
+
+.state--error { color: #ef4444; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+ @keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.grid > * {
+  opacity: 0;
+  transform: translateY(8px);
+  animation: fadeUp 240ms ease-out both;
+}
+
+@for $i from 1 through 40 {
+  .grid > *:nth-child(#{$i}) {
+    animation-delay: #{($i - 1) * 50}ms;
+  }
+}
+
+
+
+

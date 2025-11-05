@@ -1,0 +1,14 @@
+<mat-form-field appearance="outline" subscriptSizing="dynamic" class="search-field">
+  <mat-label>Search movies</mat-label>
+  <input
+    id="movie-search"
+    matInput
+    type="search"
+    placeholder="Type to filter by title..."
+    autocomplete="off"
+    (input)="onInput($event)"
+    [attr.aria-label]="'Search movies by title'"
+  />
+</mat-form-field>
+
+

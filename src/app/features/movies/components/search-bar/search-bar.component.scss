@@ -1,0 +1,22 @@
+.search {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.search__label {
+  font-size: 0.875rem;
+}
+
+.search__input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d0d5dd;
+  border-radius: 0.5rem;
+}
+
+.search__input:focus {
+  outline: 2px solid #6366f1;
+  outline-offset: 1px;
+}
+
+

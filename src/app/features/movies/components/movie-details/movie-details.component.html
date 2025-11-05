@@ -1,0 +1,29 @@
+<div class="details" role="dialog" aria-modal="true" [attr.aria-label]="movie.title">
+  <img
+    class="details__poster"
+    [ngSrc]="movie.posterUrl"
+    width="300"
+    height="450"
+    [alt]="movie.title + ' poster'"
+  />
+  <div class="details__info">
+    <h2 class="details__title">{{ movie.title }} ({{ movie.year }})</h2>
+    <div class="details__rating" aria-label="Rating">⭐ {{ movie.rating }}</div>
+    <div class="details__genres">
+
+        <mat-chip-set  aria-label="Genres">
+          @for ( g of movie.genres; track g) {
+            <mat-chip >{{ g }}</mat-chip>
+          }
+        </mat-chip-set>
+
+    </div>
+    <p class="details__desc">{{ movie.description }}</p>
+
+    <div class="details__actions">
+      <button mat-flat-button color="primary" (click)="close()" cdkFocusInitial aria-label="Close details">Close</button>
+    </div>
+  </div>
+</div>
+
+

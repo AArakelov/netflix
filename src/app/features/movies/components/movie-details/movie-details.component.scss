@@ -1,0 +1,30 @@
+.details {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 1rem;
+}
+
+.details__title {
+  margin: 0 0 0.25rem 0;
+}
+
+.details__rating {
+  color: #f59e0b;
+  margin-bottom: 0.5rem;
+}
+
+.details__desc {
+  margin-top: 0.75rem;
+}
+
+.details__actions {
+  margin-top: 1rem;
+}
+
+@media (max-width: 720px) {
+  .details {
+    grid-template-columns: 1fr;
+  }
+}
+
+

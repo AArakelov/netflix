@@ -1,0 +1,33 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "genres": ["Action", "Sci-Fi"],
+      "description": "A thief who steals corporate secrets through the use of dream-sharing technology...",
+      "rating": 8.8,
+      "posterUrl": "https://occ-0-6694-7435.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfF38pFX79O-jTPhTlcxVLo_4XuEg12Il-FTMA-E4kFp12ZlUMqOTGoLIDNikRgeXPKu5H17tfy8eJ0JjZdDixPpS7W1L_-XwFIB.webp"
+    },
+    {
+      "id": 2,
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genres": ["Action", "Drama"],
+      "description": "Batman faces the Joker, a criminal mastermind who pushes Gotham to the brink...",
+      "rating": 9.0,
+      "posterUrl": "https://occ-0-6694-7435.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdDjVPsBErdy6e9_2LrLUEe3nYH-mr7Bb-x1-rzFgSzvbWTOAXCC6iOTexHbK0McHqupNqcW_kWjqz2OaFYly39WNsV7P_Qj3uYk.webp?r=b25"
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+      "year": 2014,
+      "genres": ["Adventure", "Sci-Fi"],
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "rating": 8.6,
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg"
+    }
+  ]
+}
+
+

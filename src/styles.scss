@@ -1,1 +1,20 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* Angular Material theme setup */
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+/* Use default palettes to avoid undefined palette vars */
+$app-theme: mat.define-theme((
+  color: (
+    theme-type: light,
+  ),
+  density: (
+    scale: 0,
+  ),
+));
+
+:root {
+  @include mat.all-component-themes($app-theme);
+}
